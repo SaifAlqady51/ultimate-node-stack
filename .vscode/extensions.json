@@ -1,8 +1,7 @@
 {
     "recommendations": [
-        "dbaeumer.vscode-eslint",
+        "myml.vscode-markdown-plantuml-preview",
         "esbenp.prettier-vscode",
-        "gruntfuggly.triggertaskonsave",
-        "Prisam.prisma"
+        "jebbs.plantuml"
     ]
 }
